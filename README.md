@@ -1,16 +1,84 @@
-# React + Vite
+# 🌤️ Wheather — Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive weather app built with React. Search any city or use your current location to get real-time weather data and a 5-day forecast.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🔍 Search weather by city name
+- 📍 GPS-based current location detection
+- 🌡️ Toggle between Celsius and Fahrenheit
+- 📅 5-day weather forecast
+- 🕐 Search history (saved locally)
+- 🎨 Dynamic backgrounds based on weather condition
+- 📱 Fully responsive design
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** — UI library
+- **Vite** — Build tool
+- **OpenWeatherMap API** — Weather data
+- **LocalStorage** — Persistent search history
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/
+├── App.jsx
+├── components/
+│   ├── SearchBar.jsx
+│   ├── WeatherCard.jsx
+│   ├── ForecastCard.jsx
+│   └── SearchHistory.jsx
+├── hooks/
+│   └── useWeather.js
+├── utils/
+│   └── helpers.js
+├── constants/
+│   └── weather.js
+└── styles/
+    └── styles.js
+```
+
+## 🚀 Getting Started
+
+### 1. Clone the repo
+```bash
+git clone https://github.com/your-username/wheather.git
+cd wheather
+```
+
+### 2. Install dependencies
+```bash
+npm install
+```
+
+### 3. Add your API key
+
+Create a `.env` file in the root directory:
+```
+VITE_API_KEY=your_openweathermap_api_key
+```
+
+Get your free API key at [openweathermap.org](https://openweathermap.org/api)
+
+### 4. Run locally
+```bash
+npm run dev
+```
+
+### 5. Build for production
+```bash
+npm run build
+```
+
+## 🌐 Live Demo
+
+[View Live →](https://your-render-link.onrender.com)
+
+## 📸 Screenshot
+
+> Add a screenshot of your app here
+
+## 📄 License
+
+MIT License
